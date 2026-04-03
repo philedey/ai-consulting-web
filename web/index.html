@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="AI agent development, business automation, and analytics strategy for Canadian manufacturers and service businesses. Based in Stony Plain, AB."
+    />
+    <meta property="og:title" content="Phil Edey — AI & Automation Strategy | Stony Plain, Alberta" />
+    <meta
+      property="og:description"
+      content="AI agent development, business automation, and analytics strategy for Canadian manufacturers and service businesses. Based in Stony Plain, AB."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_CA" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Phil Edey — AI & Automation Strategy | Stony Plain, Alberta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Analytics: add GA4 or Plausible snippet here when you have an ID -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://www.yourdomain.com/#person",
+            "name": "Phil Edey",
+            "jobTitle": "AI & Automation Strategist",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Stony Plain",
+              "addressRegion": "AB",
+              "addressCountry": "CA"
+            },
+            "areaServed": ["Western Canada", "Canada"],
+            "knowsAbout": [
+              "Artificial intelligence",
+              "Business automation",
+              "Business intelligence",
+              "Zoho",
+              "n8n"
+            ],
+            "url": "https://www.yourdomain.com/"
+          },
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://www.yourdomain.com/#business",
+            "name": "Phil Edey — AI & Automation Consulting",
+            "description": "AI agent development, business automation, and analytics strategy for Canadian manufacturers and service businesses.",
+            "areaServed": {
+              "@type": "AdministrativeArea",
+              "name": "Western Canada"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Stony Plain",
+              "addressRegion": "AB",
+              "addressCountry": "CA"
+            },
+            "url": "https://www.yourdomain.com/"
+          }
+        ]
+      }
+    </script>
+    <!-- Netlify parses this static form at deploy time; keep field names in sync with Contact.tsx -->
+    <form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="contact" />
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="text" name="company" />
+      <textarea name="message"></textarea>
+      <input name="bot-field" />
+    </form>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
