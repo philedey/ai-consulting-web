@@ -1,0 +1,11 @@
+# Netlify reads this from the repo root. Do not rely on UI-only base-directory settings.
+[build]
+  base = "web"
+  command = "npm run build"
+  publish = "dist"
+
+# SPA: serve index.html for all routes (Vite/React single-page app)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

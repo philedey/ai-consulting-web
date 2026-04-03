@@ -21,4 +21,6 @@ git push origin main
 
 ## Netlify
 
-Connect this repository and set the **base directory** to `web` (or rely on `web/netlify.toml` if Netlify reads it from the subdirectory). Build command: `npm run build`, publish directory: `dist`.
+This repo includes **`netlify.toml` at the root** with `base = "web"`, so Netlify builds from `web/` and publishes `web/dist`. Link the GitHub repo as-is; you should not need to set base directory manually in the UI (if you did, clear it or match `web`).
+
+If you still see Netlify’s generic “Page not found”, trigger **Deploys → Trigger deploy → Clear cache and deploy site**.
