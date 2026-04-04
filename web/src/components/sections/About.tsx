@@ -6,7 +6,7 @@ export function About() {
   return (
     <section
       id="about"
-      className="border-b border-stone-200 bg-stone-50 py-16 md:py-24"
+      className="border-b border-stone-200/80 bg-gradient-to-b from-stone-100/70 via-amber-50/30 to-stone-50 py-16 md:py-24"
       aria-labelledby="about-heading"
     >
       <div className="mx-auto max-w-6xl px-4 md:px-6">

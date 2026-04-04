@@ -7,10 +7,10 @@ const base =
 
 const variants: Record<Variant, string> = {
   primary:
-    'bg-amber-500 text-navy-950 hover:bg-amber-600 focus-visible:outline-amber-500 shadow-md shadow-amber-600/15',
+    'bg-gradient-to-b from-amber-400 to-amber-600 text-navy-950 hover:from-amber-500 hover:to-amber-600 focus-visible:outline-amber-500 shadow-md shadow-amber-700/25 ring-1 ring-amber-400/40',
   secondary:
-    'border border-navy-900/20 bg-white text-navy-900 hover:border-navy-900/40 hover:bg-stone-50 focus-visible:outline-amber-500',
-  ghost: 'text-navy-900 hover:bg-navy-900/5 focus-visible:outline-amber-500',
+    'border border-navy-900/15 bg-gradient-to-b from-white to-stone-50 text-navy-900 shadow-sm shadow-stone-300/30 hover:border-amber-500/30 hover:from-stone-50 hover:to-white focus-visible:outline-amber-500',
+  ghost: 'text-navy-900 hover:bg-gradient-to-r hover:from-navy-900/[0.04] hover:to-amber-500/[0.06] focus-visible:outline-amber-500',
 }
 
 type Props = HTMLMotionProps<'button'> & {

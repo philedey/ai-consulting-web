@@ -17,7 +17,7 @@ export function SectionHeading({ id, eyebrow, title, description, tone = 'light'
     <header id={id} className="mx-auto mb-12 max-w-3xl text-center">
       {eyebrow ? (
         <motion.p
-          className={`mb-2 text-xs font-semibold uppercase tracking-wider ${dark ? 'text-amber-400' : 'text-amber-600'}`}
+          className={`mb-2 text-xs font-semibold uppercase tracking-wider ${dark ? 'text-amber-400' : 'bg-gradient-to-r from-amber-700 to-amber-500 bg-clip-text text-transparent'}`}
           initial={{ opacity: 0, y: 8 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-10%' }}

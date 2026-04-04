@@ -30,9 +30,14 @@ export function Contact() {
   }
 
   return (
-    <section id="contact" className="relative overflow-hidden bg-navy-900 py-16 text-stone-100 md:py-24" aria-labelledby="contact-heading">
-      <div className="pointer-events-none absolute -right-40 top-0 h-96 w-96 rounded-full bg-amber-500/10 blur-3xl" aria-hidden="true" />
-      <div className="pointer-events-none absolute -left-32 bottom-0 h-72 w-72 rounded-full bg-navy-700/40 blur-3xl" aria-hidden="true" />
+    <section
+      id="contact"
+      className="relative overflow-hidden bg-gradient-to-b from-navy-950 via-navy-900 to-navy-950 py-16 text-stone-100 md:py-24"
+      aria-labelledby="contact-heading"
+    >
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-amber-500/[0.07] via-transparent to-navy-800/30" aria-hidden="true" />
+      <div className="pointer-events-none absolute -right-40 top-0 h-96 w-96 rounded-full bg-gradient-to-br from-amber-400/20 to-amber-600/10 blur-3xl" aria-hidden="true" />
+      <div className="pointer-events-none absolute -left-32 bottom-0 h-80 w-80 rounded-full bg-gradient-to-tr from-navy-700/50 to-navy-950/40 blur-3xl" aria-hidden="true" />
 
       <div className="relative mx-auto max-w-6xl px-4 md:px-6">
         <SectionHeading

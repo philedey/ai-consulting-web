@@ -30,7 +30,7 @@ function HeroStat({
   return (
     <motion.div
       ref={ref}
-      className="rounded-xl border border-stone-200/90 bg-white/70 px-4 py-4 shadow-sm backdrop-blur-md md:px-5"
+      className="rounded-xl border border-stone-200/80 bg-gradient-to-br from-white/95 via-white/85 to-amber-50/40 px-4 py-4 shadow-md shadow-stone-400/15 ring-1 ring-white/50 backdrop-blur-md md:px-5"
       initial={{ opacity: 0, y: 16 }}
       animate={inView ? { opacity: 1, y: 0 } : {}}
       transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}

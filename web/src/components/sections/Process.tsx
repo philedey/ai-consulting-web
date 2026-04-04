@@ -40,7 +40,7 @@ export function Process() {
   return (
     <section
       id="process"
-      className="border-b border-stone-200 bg-white py-16 md:py-24"
+      className="border-b border-stone-200/80 bg-gradient-to-b from-white via-stone-50/50 to-white py-16 md:py-24"
       aria-labelledby="process-heading"
     >
       <div className="mx-auto max-w-6xl px-4 md:px-6">
@@ -51,7 +51,7 @@ export function Process() {
           description="A straight line from messy reality to something your team can run."
         />
         <motion.ol
-          className="relative mx-auto max-w-3xl space-y-8 before:absolute before:left-[15px] before:top-2 before:h-[calc(100%-1rem)] before:w-px before:bg-gradient-to-b before:from-amber-500/50 before:via-stone-200 before:to-stone-200 md:before:left-[19px]"
+          className="relative mx-auto max-w-3xl space-y-8 before:absolute before:left-[15px] before:top-2 before:h-[calc(100%-1rem)] before:w-[2px] before:rounded-full before:bg-gradient-to-b before:from-amber-400/70 before:via-amber-500/25 before:to-stone-300/80 before:shadow-[0_0_12px_rgba(212,145,59,0.15)] md:before:left-[19px]"
           variants={listVariants}
           initial="hidden"
           whileInView="show"
@@ -63,8 +63,8 @@ export function Process() {
               variants={itemVariants}
               className="relative flex gap-6 pl-2 md:gap-8"
             >
-              <motion.span
-                className="relative z-10 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-navy-900 text-sm font-semibold text-amber-500 shadow-md shadow-navy-900/25 md:h-10 md:w-10"
+                <motion.span
+                  className="relative z-10 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-navy-800 to-navy-950 text-sm font-semibold text-amber-400 shadow-lg shadow-navy-900/35 ring-2 ring-amber-500/20 md:h-10 md:w-10"
                 aria-hidden="true"
                 whileHover={{ scale: 1.08 }}
                 transition={{ type: 'spring', stiffness: 400, damping: 18 }}

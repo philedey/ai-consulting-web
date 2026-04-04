@@ -25,7 +25,7 @@ export function Problems() {
   return (
     <section
       id="problem"
-      className="border-b border-stone-200 bg-white py-16 md:py-24"
+      className="border-b border-stone-200/80 bg-gradient-to-b from-white via-stone-50/90 to-amber-50/25 py-16 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.9)] md:py-24"
       aria-labelledby="problem-heading"
     >
       <div className="mx-auto max-w-6xl px-4 md:px-6">
@@ -39,7 +39,7 @@ export function Problems() {
           {items.map((item, i) => (
             <Reveal key={item.title} delay={i * 0.06}>
               <Card className="h-full">
-                <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-navy-900 text-sm font-bold text-amber-500">
+                <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-gradient-to-br from-navy-800 to-navy-950 text-sm font-bold text-amber-400 shadow-md shadow-navy-900/30 ring-1 ring-white/10">
                   {i + 1}
                 </div>
                 <h3 className="text-lg font-semibold text-navy-900">{item.title}</h3>

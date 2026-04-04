@@ -41,7 +41,7 @@ export function Services() {
   return (
     <section
       id="services"
-      className="border-b border-stone-200 bg-stone-50 py-16 md:py-24"
+      className="border-b border-stone-200/80 bg-gradient-to-b from-amber-50/60 via-stone-100 to-stone-100/95 py-16 md:py-24"
       aria-labelledby="services-heading"
     >
       <div className="mx-auto max-w-6xl px-4 md:px-6">
@@ -60,7 +60,7 @@ export function Services() {
               <Reveal key={s.title}>
                 <motion.li
                   layout
-                  className="overflow-hidden rounded-xl border border-stone-200 bg-white shadow-sm"
+                  className="overflow-hidden rounded-xl border border-stone-200/90 bg-gradient-to-br from-white via-white to-stone-50/80 shadow-md shadow-stone-300/20 ring-1 ring-white/50"
                   transition={{ layout: { duration: 0.28, ease: [0.22, 1, 0.36, 1] } }}
                 >
                   <h3>

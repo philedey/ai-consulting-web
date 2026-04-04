@@ -15,7 +15,7 @@ import { MotionRoot } from './providers/MotionRoot'
 function App() {
   return (
     <MotionRoot>
-      <div className="relative min-h-svh bg-stone-50">
+      <div className="app-shell relative">
         <GrainOverlay />
         <a
           href="#main"

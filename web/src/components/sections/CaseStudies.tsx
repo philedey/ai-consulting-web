@@ -35,7 +35,7 @@ export function CaseStudies() {
   return (
     <section
       id="results"
-      className="border-b border-stone-200 bg-stone-50 py-16 md:py-24"
+      className="border-b border-stone-200/80 bg-gradient-to-b from-stone-100/90 via-amber-50/20 to-stone-50 py-16 md:py-24"
       aria-labelledby="results-heading"
     >
       <div className="mx-auto max-w-6xl px-4 md:px-6">

@@ -63,7 +63,7 @@ export function Pricing() {
   return (
     <section
       id="pricing"
-      className="border-b border-stone-200 bg-white py-16 md:py-24"
+      className="border-b border-stone-200/80 bg-gradient-to-b from-white via-stone-50/70 to-amber-50/25 py-16 md:py-24"
       aria-labelledby="pricing-heading"
     >
       <div className="mx-auto max-w-6xl px-4 md:px-6">
@@ -115,7 +115,7 @@ export function Pricing() {
         </div>
 
         <Reveal className="mt-14">
-          <div className="rounded-2xl border border-stone-200 bg-stone-50/80 px-6 py-8 md:px-10">
+          <div className="rounded-2xl border border-stone-200/90 bg-gradient-to-br from-stone-50 via-white to-amber-50/20 px-6 py-8 shadow-md shadow-stone-300/25 ring-1 ring-white/50 md:px-10">
             <h3 className="font-display text-center text-lg font-semibold text-navy-900 md:text-xl">
               Add-ons & options
             </h3>
@@ -126,7 +126,7 @@ export function Pricing() {
               {addOns.map((a) => (
                 <li
                   key={a.title}
-                  className="rounded-xl border border-stone-200 bg-white px-4 py-3 shadow-sm"
+                  className="rounded-xl border border-stone-200/90 bg-gradient-to-br from-white to-stone-50/80 px-4 py-3 shadow-sm shadow-stone-300/20"
                 >
                   <p className="font-medium text-navy-900">{a.title}</p>
                   <p className="mt-1 text-sm text-stone-600">{a.detail}</p>

@@ -31,7 +31,7 @@ export function Header() {
         boxShadow: shadow,
         borderBottomColor: borderColor,
       }}
-      className="sticky top-0 z-50 border-b bg-white/80 backdrop-blur-md supports-[backdrop-filter]:bg-white/70"
+      className="sticky top-0 z-50 border-b border-stone-200/70 bg-gradient-to-b from-white/92 via-amber-50/25 to-white/88 backdrop-blur-md supports-[backdrop-filter]:from-white/88"
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 md:px-6">
         <motion.a

@@ -4,7 +4,7 @@ export function Footer() {
   const year = new Date().getFullYear()
   return (
     <motion.footer
-      className="border-t border-stone-200 bg-white"
+      className="border-t border-stone-300/60 bg-gradient-to-b from-stone-100 via-stone-100 to-stone-200/50"
       initial={{ opacity: 0 }}
       whileInView={{ opacity: 1 }}
       viewport={{ once: true, margin: '-5%' }}
